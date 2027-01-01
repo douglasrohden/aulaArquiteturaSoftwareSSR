@@ -1,7 +1,3 @@
-Here’s a cleaner, more professional README tailored for your repository:
-
----
-
 # 🚀 Aula de Arquitetura de Software com SSR (Next.js)
 
 Este projeto é uma aplicação construída com Next.js utilizando o conceito de **Server-Side Rendering (SSR)**. Foi criado com base no `create-next-app` e serve como material prático para estudo de arquitetura moderna de aplicações web.
